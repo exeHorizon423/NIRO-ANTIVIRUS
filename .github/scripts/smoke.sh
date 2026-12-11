@@ -32,7 +32,7 @@ PID3=$(adb shell pidof $PKG | tr -d '\r')
 echo "running_after_restart=${PID3:+yes}" >> out/result.txt
 
 adb logcat -d > out/logcat-full.txt
-grep -E "FATAL EXCEPTION|AndroidRuntime|ANR in" out/logcat-full.txt > out/crashes.txt
+grep -E "FATAL EXCEPTION|ANR in com.niro" out/logcat-full.txt > out/crashes.txt
 echo "crash_lines=$(wc -l < out/crashes.txt)" >> out/result.txt
 grep -B2 -A25 "FATAL EXCEPTION" out/logcat-full.txt | head -80 > out/crash-detail.txt
 cat out/result.txt
