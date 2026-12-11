@@ -1,0 +1,5 @@
+api=31
+running_after_launch=yes
+running_after_rotation=yes
+running_after_restart=yes
+crash_lines=0
