@@ -22,6 +22,7 @@ import okhttp3.OkHttpClient
 import okhttp3.Request
 import okhttp3.RequestBody
 import okhttp3.RequestBody.Companion.toRequestBody
+import okhttp3.ResponseBody.Companion.toResponseBody
 import okhttp3.Response
 import okio.BufferedSink
 import okio.source
@@ -219,7 +220,7 @@ class VirusTotalClient(
             .protocol(okhttp3.Protocol.HTTP_1_1)
             .code(404)
             .message(message ?: "Not Found")
-            .body("".toRequestBody(null))
+            .body("".toResponseBody(null))
             .build()
 
     private fun backoffMs(attempt: Int): Long = minOf(1_000L shl (attempt - 1), 8_000L)
