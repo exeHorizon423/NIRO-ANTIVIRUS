@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.niro.antivirus.CoreAndParserTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-11T06:11:57" hostname="runnervm5g69j" time="0.09">
+  <properties/>
+  <testcase name="sha256OfKnownInput" classname="com.niro.antivirus.CoreAndParserTest" time="0.04"/>
+  <testcase name="verdictNeverClaimsSafe" classname="com.niro.antivirus.CoreAndParserTest" time="0.015"/>
+  <testcase name="parsesErrorsAndIds" classname="com.niro.antivirus.CoreAndParserTest" time="0.004"/>
+  <testcase name="reportJsonRoundTrips" classname="com.niro.antivirus.CoreAndParserTest" time="0.004"/>
+  <testcase name="formatsSizes" classname="com.niro.antivirus.CoreAndParserTest" time="0.021"/>
+  <testcase name="matchesVendorNames" classname="com.niro.antivirus.CoreAndParserTest" time="0.0"/>
+  <testcase name="fileWithoutAnalysisIsNotUsable" classname="com.niro.antivirus.CoreAndParserTest" time="0.001"/>
+  <testcase name="parsesFileReport" classname="com.niro.antivirus.CoreAndParserTest" time="0.001"/>
+  <testcase name="parsesAnalysis" classname="com.niro.antivirus.CoreAndParserTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
