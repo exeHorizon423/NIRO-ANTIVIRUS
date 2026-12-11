@@ -25,7 +25,7 @@ class CoreAndParserTest {
           "Kaspersky":{"engine_name":"Kaspersky","category":"malicious","result":"Trojan.Test","method":"blacklist","engine_version":"22.0","engine_update":"20241210"},
           "Microsoft":{"engine_name":"Microsoft","category":"undetected","result":null,"method":"blacklist","engine_version":"1.1","engine_update":"20241209"},
           "Google":{"engine_name":"Google","category":"harmless","result":null}
-        }},"meta":{"file_info":{"sha256":"aa","size":42}}}}
+        }}},"meta":{"file_info":{"sha256":"aa","size":42}}}
     """.trimIndent()
 
     @Test fun parsesAnalysis() {
