@@ -1,0 +1,8 @@
+
+com.niro.antivirus.ScreenshotTest:......
+
+Time: 17.664
+
+OK (6 tests)
+
+
