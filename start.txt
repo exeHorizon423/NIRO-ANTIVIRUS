@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.niro.antivirus/.app.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.niro.antivirus/.app.MainActivity
+TotalTime: 2137
+WaitTime: 2139
+Complete
