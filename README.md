@@ -1,5 +1,27 @@
 # Niro Antivirus
 
+[![Download APK](https://img.shields.io/badge/Download-APK-1E6FE0?style=for-the-badge&logo=android&logoColor=white)](https://github.com/exeHorizon423/NIRO-ANTIVIRUS/releases/download/latest/NIRO-ANTIVIRUS-debug.apk)
+
+## Download APK
+
+**[Download NIRO-ANTIVIRUS-debug.apk](https://github.com/exeHorizon423/NIRO-ANTIVIRUS/releases/download/latest/NIRO-ANTIVIRUS-debug.apk)** - clicking this link starts the download right away.
+
+Direct link: https://github.com/exeHorizon423/NIRO-ANTIVIRUS/releases/download/latest/NIRO-ANTIVIRUS-debug.apk
+
+Requires Android 9 or newer. After downloading, open the file and allow "Install unknown apps" for your browser or file manager when Android asks.
+
+## Useful links
+
+| What | Link |
+| --- | --- |
+| VirusTotal sign in | https://www.virustotal.com/gui/sign-in |
+| VirusTotal create account | https://www.virustotal.com/gui/join-us |
+| Get your VirusTotal API key (sign in first) | https://www.virustotal.com/gui/my-apikey |
+| VirusTotal API v3 documentation | https://docs.virustotal.com/reference/overview |
+| Public vs premium API (limits and usage rules) | https://docs.virustotal.com/reference/public-vs-premium-api |
+| All releases of this app | https://github.com/exeHorizon423/NIRO-ANTIVIRUS/releases |
+| Latest CI builds | https://github.com/exeHorizon423/NIRO-ANTIVIRUS/actions |
+
 Android app (Kotlin, Jetpack Compose, Material 3) that checks files you choose with the **VirusTotal API v3**: SHA-256 lookup, upload when needed, polling, and a detailed per-vendor report.
 
 > Niro scans only files you select. It is **not** real-time, device-wide antivirus and cannot remove malware. A clean result is not a guarantee of safety.
@@ -8,7 +30,7 @@ Android app (Kotlin, Jetpack Compose, Material 3) that checks files you choose w
 - Architecture: MVVM + Clean Architecture (see [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md))
 
 ## Install
-Download `NIRO-ANTIVIRUS-debug.apk` from the **Releases** page ("Niro Antivirus - latest build") or from the artifacts of the latest *Android CI* run, then install it (allow installs from your browser/file manager). A signed release APK is produced only when signing secrets are configured (below).
+Use the download link above (also available on the Releases page and as an artifact of the latest *Android CI* run). A signed release APK is produced only when signing secrets are configured (below).
 
 ## Configure the VirusTotal API key
 1. Create a free account at virustotal.com and copy your API key from your profile.
